@@ -5,7 +5,7 @@
 To use Google Developer Program ("Program") and any Google Developer Program
 paid membership ("Paid Services"), you must accept (1) the [Google Terms of
 Service](https://policies.google.com/terms), and (2) the
-[Google Developer Program Content Policy](https://developers.google.com/profile/content-policy). Terms that are not
+[Google Developer Program Content Policy](https://developers.google.com/profile/content-policy.md.txt). Terms that are not
 defined in these Google Developer Program Terms of Service have the meanings
 given to them in the Google Terms of Service.
 
@@ -41,12 +41,12 @@ entity while participating in the Program.
 ## Removal from Program
 
 Google may immediately remove you from Google Developer Program at its sole
-discretion at any time for violation of our [Policy](https://developers.google.com/profile/content-policy) or these
+discretion at any time for violation of our [Policy](https://developers.google.com/profile/content-policy.md.txt) or these
 Terms of Service, and no refund will be provided for any fees previously paid.
 
 ## Using the Program
 
-Our [FAQ](https://developers.google.com/profile/help/faq) contains general information about the Program, including
+Our [FAQ](https://developers.google.com/profile/help/faq.md.txt) contains general information about the Program, including
 restricted activities, usage limits, and supported platforms. You agree to those
 policies and usage limitations.
 
@@ -89,7 +89,7 @@ With your Google Developer Program Paid Services you agree:
 
 Our support resources and forums are intended to provide you with assistance and
 facilitate collaboration with other developers. In addition to adhering to our
-[Google Developer Program Content Policy](https://developers.google.com/profile/content-policy), you agree to the
+[Google Developer Program Content Policy](https://developers.google.com/profile/content-policy.md.txt), you agree to the
 following when using these resources:
 
 - Be respectful: Treat other users with courtesy and respect.
@@ -99,4 +99,4 @@ following when using these resources:
 ## Contact Us
 
 If you have any questions about these Google Developer Program Terms of Service,
-reach out to support via the options listed in the [Help page](https://developers.google.com/profile/help/faq).
+reach out to support via the options listed in the [Help page](https://developers.google.com/profile/help/faq.md.txt).
